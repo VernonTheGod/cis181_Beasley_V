@@ -1,0 +1,241 @@
+:root {
+  --ink: #1c140f;
+  --cream: #f7f1e8;
+  --paper: #fffaf3;
+  --red: #9d2c2c;
+  --gold: #e4b15a;
+  --line: #e4d8c8;
+  --muted: #5c5148;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 100%;
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.55;
+}
+
+button { cursor: pointer; }
+
+img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.site-header {
+  background: var(--ink);
+  color: var(--cream);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6em;
+  padding: 0.8em 4%;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.brand {
+  color: inherit;
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 1.05em;
+}
+
+.brand span {
+  display: block;
+  color: var(--gold);
+  font-size: 0.72em;
+  letter-spacing: 0.16em;
+}
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  color: var(--cream);
+  border: 1px solid var(--gold);
+  padding: 0.45em 0.8em;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1em;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 1em;
+}
+
+.site-nav a {
+  color: var(--cream);
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.95em;
+}
+
+.site-nav a.active,
+.site-nav a:hover { color: var(--gold); }
+
+main {
+  width: 92%;
+  max-width: 60em;
+  margin: 0 auto;
+  padding: 1.6em 0 3em;
+}
+
+.hero h1,
+.page-title {
+  font-size: 2.2em;
+  line-height: 1.1;
+  margin: 0 0 0.4em;
+}
+
+.lead { font-size: 1.15em; max-width: 42em; }
+
+.actions { display: flex; flex-wrap: wrap; gap: 0.6em; margin: 1em 0 0.4em; }
+
+.button,
+button.button {
+  display: inline-block;
+  background: var(--red);
+  color: white;
+  text-decoration: none;
+  border: 0;
+  padding: 0.55em 0.9em;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1em;
+}
+
+.photo-frame {
+  margin: 1em 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 0.5em;
+}
+
+.photo-frame figcaption {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.85em;
+  color: var(--muted);
+  margin-top: 0.4em;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1em;
+  margin-top: 1.4em;
+}
+
+.card,
+.panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 0.25em solid var(--red);
+  padding: 1em;
+}
+
+.card h2,
+.panel h2 { margin: 0 0 0.4em; font-size: 1.45em; }
+
+.kicker {
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.78em;
+  color: var(--red);
+  margin: 0 0 0.4em;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--paper);
+  margin: 0.8em 0 1.4em;
+  font-size: 0.95em;
+}
+
+th, td {
+  border: 1px solid var(--line);
+  padding: 0.6em;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: var(--ink);
+  color: var(--cream);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+fieldset {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  margin: 0 0 1em;
+  padding: 0.8em 1em 1em;
+}
+
+legend {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  padding: 0 0.4em;
+}
+
+label { display: block; margin: 0.6em 0 0.25em; }
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  max-width: 34em;
+  padding: 0.55em;
+  font: inherit;
+  border: 1px solid var(--line);
+  background: white;
+}
+
+textarea { min-height: 8em; }
+
+.error {
+  color: var(--red);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.result {
+  background: #fff4d6;
+  border-left: 0.25em solid var(--gold);
+  padding: 0.8em 0.9em;
+  margin-top: 1em;
+}
+
+.site-footer {
+  background: var(--ink);
+  color: var(--cream);
+  text-align: center;
+  padding: 1.1em 4% 1.3em;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9em;
+}
+
+@media (max-width: 760px) {
+  .menu-toggle { display: inline-block; }
+  .site-nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    padding-top: 0.4em;
+  }
+  .site-nav.open { display: flex; }
+  .cards { grid-template-columns: 1fr; }
+  .hero h1, .page-title { font-size: 1.7em; }
+}
