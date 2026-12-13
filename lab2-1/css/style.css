@@ -3,93 +3,94 @@
 /* ==========================================
    Lab 1-4: CSS Foundations (Do not Modify)
    ========================================== */
+/* Shared page layout */
 body {
-    background-color: #FCFCFC;
-    color: #4A4A4A;
-    font-family: Verdana, Arial, sans-serif;
-    font-size: 15px;
-    padding-left: 40px;
-    padding-right: 40px;
-}
-
-h1,
-h2 {
+    margin: 0;
     font-family: Georgia, "Times New Roman", serif;
+    background: #e7f0ea;
+    color: #1c2b24;
 }
 
-h1 {
-    color: #1A1A1A;
-    font-size: 52px;
-    letter-spacing: 2px;
-    text-shadow: 1px 1px 2px #D5D5D5;
+.page-wrapper {
+    max-width: 50em;
+    margin: 0 auto;
+    padding: 1em 2em;
 }
 
-h2 {
-    color: #0097A7;
-    font-size: 28px;
+header, footer {
+    background: linear-gradient(#1f6f8b, #145369);
+    color: #f7fbf8;
+    padding: 0.8em 1.2em;
 }
 
-img {
-    width: 380px;
-    border: 2px solid #0097A7;
-    margin: 20px 0;
+header h1, header h2, footer p {
+    margin: 0.2em 0;
 }
 
-/* ==========================================
-   Lab 1-5: Tables and Forms - Start Here!
-   ========================================== */
+/* Page content */
+.content, .survey-content {
+    margin: 1em 0;
+    padding: 0.5em 0 1em;
+    line-height: 1.5;
+    max-width: 42em;
+}
 
-/* Table Styling */
-
-table {
+.survey-content table {
+    width: 100%;
     border-collapse: collapse;
-    margin-bottom: 50px;
+    margin: 0 0 1.2em;
 }
 
-th {
-    border: 1px solid #2E8B57;
-    background-color: #D9F3F5;
-    color: #0097A7;
-    padding: 8px;
+.survey-content th, .survey-content td {
+    border: 1px solid #b7c9bf;
+    padding: 0.4em 0.6em;
     text-align: left;
 }
 
-td {
-    border: 1px solid #2E8B57;
-    padding: 8px;
+#earth-image {
+    float: right;
+    width: 280px;
+    max-width: 45%;
+    height: auto;
+    margin: 0 0 1em 1em;
 }
 
-
-/* Form Styling */
-
-form {
-    margin-top: 35px;
+.clear {
+    clear: both;
 }
 
+label {
+    display: block;
+    margin: 0.6em 0 0.2em;
+}
 
+input, select, textarea {
+    width: 100%;
+    max-width: 24em;
+    padding: 0.4em;
+}
 
-input,
-select,
 textarea {
-    border: 1px solid #2E8B57;
-    padding: 5px;
-    margin-top: 5px;
-    margin-bottom: 10px;
-    font-family: Verdana, Arial, sans-serif;
-    font-size: 12px;
+    min-height: 6em;
 }
 
-input[type="radio"] {
-    margin-top: 12px;
+/* Link states in LoVe HAte order */
+a:link {
+    color: #0b6e4f;
 }
 
-input[type="radio"] + label {
-    margin-right: 24px;
+a:visited {
+    color: #3d5a4c;
 }
 
-input[type="submit"] {
-    background-color: #0097A7;
-    color: white;
-    border: none;
-    padding: 8px 16px;
+a:hover {
+    color: #14845f;
+}
+
+a:active {
+    color: #c47b2b;
+}
+
+a:focus {
+    text-decoration: underline;
 }
